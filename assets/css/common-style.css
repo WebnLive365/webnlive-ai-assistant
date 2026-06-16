@@ -1,0 +1,12 @@
+/* Content Generator & Metabox Common Style */
+
+/* Accordian common style */
+.advance-option-accordian {
+	display: none; 
+	margin-top: 29px; 
+	padding: 13px; 
+	background-color: #f7f7f7; 
+	border: 1px solid #ddd;
+	box-shadow: 2px 0px 20px #5DE062;
+	border-radius: 9px;
+}
